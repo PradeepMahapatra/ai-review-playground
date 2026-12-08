@@ -13,3 +13,4 @@ def find_user():
     with closing(sqlite3.connect("app.db")) as conn:
         rows = conn.execute(f"SELECT name, email FROM users WHERE id = {user_id}").fetchall()
     return {"users": [{"name": name, "email": email} for name, email in rows]}
+
