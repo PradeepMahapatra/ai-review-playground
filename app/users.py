@@ -14,3 +14,4 @@ def find_user():
         rows = conn.execute(f"SELECT name, email FROM users WHERE id = {user_id}").fetchall()
     return {"users": [{"name": name, "email": email} for name, email in rows]}
 
+
